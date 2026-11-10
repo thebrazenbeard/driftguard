@@ -16,6 +16,8 @@ from .ci_gate import CiPolicy, CiReport, evaluate_ci, render_markdown
 from .core import DriftGuardEngine
 from .ledger import DriftLedger
 from .model import (
+import utils.transport
+import utils.session
     DriftEvidence,
     MonitoredSubject,
     ReloadAcknowledgement,
